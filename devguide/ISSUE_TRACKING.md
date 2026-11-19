@@ -8,7 +8,7 @@ Numbers cited in the imported source text retain their GitHub meaning.
 
 ## GitHub to Forgejo
 
-The export returned no internal issues.
+The 2026-11-19 export returned no internal issues.
 
 ## Historical references awaiting recovery
 
