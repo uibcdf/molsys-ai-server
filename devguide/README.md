@@ -1,5 +1,8 @@
 # MolSys-AI Server Development Guide
 
+[Issue tracking](ISSUE_TRACKING.md) records the internal tracker,
+GitHub issue mappings and recovery status.
+
 ## Mission
 
 `molsys-ai-server` provides shared remote services for MolSys-AI:
